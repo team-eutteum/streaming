@@ -9,22 +9,22 @@ function ModalOneClickMelon({ onClose }: { onClose: () => void }) {
           <p className="list-tit f-bd3">ANDROID</p>
           <ul className="grid-2">
             <li className="list">
-              <Button size="lg" href={'https://tinyurl.com/mu6xtv9u'} noBlank>
+              <Button size="lg" href={'https://tinyurl.com/yfdwseeh'} noBlank>
                 원클릭1
               </Button>
             </li>
             <li className="list">
-              <Button size="lg" href={'https://tinyurl.com/32bup8d6'} noBlank>
+              <Button size="lg" href={'https://tinyurl.com/yp6f9w25'} noBlank>
                 원클릭2
               </Button>
             </li>
             <li className="list">
-              <Button size="lg" href={'https://tinyurl.com/332bbh65'} noBlank>
+              <Button size="lg" href={'https://tinyurl.com/ytd77n9b'} noBlank>
                 원클릭3
               </Button>
             </li>
             <li className="list">
-              <Button size="lg" href={'https://tinyurl.com/j84y2s4u'} noBlank>
+              <Button size="lg" href={'https://tinyurl.com/yf98cthf'} noBlank>
                 원클릭4
               </Button>
             </li>
@@ -32,7 +32,7 @@ function ModalOneClickMelon({ onClose }: { onClose: () => void }) {
         </div>
         <div className="list-wrap">
           <p className="list-tit f-bd3">
-            IOS{' '}
+            IOS
             <span
               style={{
                 fontSize: '12rem',
@@ -44,12 +44,12 @@ function ModalOneClickMelon({ onClose }: { onClose: () => void }) {
           </p>
           <ul className="grid-2">
             <li className="list">
-              <Button size="lg" href={'https://tinyurl.com/mt8ny99b'}>
+              <Button size="lg" href={'https://tinyurl.com/2sr3mxb7'}>
                 아이폰
               </Button>
             </li>
             <li className="list">
-              <Button size="lg" href={'https://tinyurl.com/236awrxv'}>
+              <Button size="lg" href={'https://tinyurl.com/5n9x4ywu'}>
                 아이패드
               </Button>
             </li>
@@ -59,22 +59,22 @@ function ModalOneClickMelon({ onClose }: { onClose: () => void }) {
           <p className="list-tit f-bd3">PC</p>
           <ul className="grid-2">
             <li className="list">
-              <Button size="lg" href={'https://tinyurl.com/2y9sjesm'}>
+              <Button size="lg" href={'https://tinyurl.com/4wryw287'}>
                 원클릭1
               </Button>
             </li>
             <li className="list">
-              <Button size="lg" href={'https://tinyurl.com/5n89k9as'}>
+              <Button size="lg" href={'https://tinyurl.com/4rseu6kd'}>
                 원클릭2
               </Button>
             </li>
             <li className="list">
-              <Button size="lg" href={'https://tinyurl.com/2ybzs7a2'}>
+              <Button size="lg" href={'https://tinyurl.com/295u2cz2'}>
                 원클릭3
               </Button>
             </li>
             <li className="list">
-              <Button size="lg" href={'https://tinyurl.com/4etx7887'}>
+              <Button size="lg" href={'https://tinyurl.com/mw2ff2xn'}>
                 원클릭4
               </Button>
             </li>

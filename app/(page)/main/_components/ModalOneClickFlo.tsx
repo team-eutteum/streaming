@@ -7,7 +7,7 @@ function ModalOneClickFlo({ onClose }: { onClose: () => void }) {
       <Modal.Body>
         <div className="list-wrap">
           <p className="list-tit f-bd3">
-            ANDROID & IOS{' '}
+            ANDROID & IOS
             <span
               style={{
                 fontSize: '12rem',
@@ -19,7 +19,7 @@ function ModalOneClickFlo({ onClose }: { onClose: () => void }) {
           </p>
           <ul className="grid-1">
             <li className="list">
-              <Button size="lg" href={'https://tinyurl.com/3nv3pcwu'} noBlank>
+              <Button size="lg" href={'https://tinyurl.com/yc5z92pz'} noBlank>
                 원클릭
               </Button>
             </li>

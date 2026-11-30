@@ -29,6 +29,15 @@ function BannerSwiper() {
     >
       <SwiperSlide>
         <Link
+          href="https://youtu.be/e5CWgZVzsvQ?si=6Jj0-kewCFxzyEHw"
+          target="_blank"
+          className="banner-slide"
+        >
+          <Image src="/images/main/banner/lowkey.jpg" alt="lowkey" fill />
+        </Link>
+      </SwiperSlide>
+      <SwiperSlide>
+        <Link
           href="https://youtu.be/RgkoXU4BlOE?si=6jtNygoNFhjVPW-h"
           target="_blank"
           className="banner-slide"

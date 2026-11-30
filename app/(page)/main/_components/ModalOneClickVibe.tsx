@@ -7,7 +7,7 @@ function ModalOneClickVibe({ onClose }: { onClose: () => void }) {
       <Modal.Body>
         <div className="list-wrap">
           <p className="list-tit f-bd3">
-            ANDROID & IOS{' '}
+            ANDROID & IOS
             <span
               style={{
                 fontSize: '12rem',
@@ -19,22 +19,22 @@ function ModalOneClickVibe({ onClose }: { onClose: () => void }) {
           </p>
           <ul className="grid-2">
             <li className="list">
-              <Button size="lg" href={'https://tinyurl.com/dtjnfkkj'} noBlank>
+              <Button size="lg" href={'https://tinyurl.com/ypzw5dbk'} noBlank>
                 원클릭1
               </Button>
             </li>
             <li className="list">
-              <Button size="lg" href={'https://tinyurl.com/y6cmm2wc'} noBlank>
+              <Button size="lg" href={'https://tinyurl.com/3f6ermwk'} noBlank>
                 원클릭2
               </Button>
             </li>
             <li className="list">
-              <Button size="lg" href={'https://tinyurl.com/mvb6kc6j'} noBlank>
+              <Button size="lg" href={'https://tinyurl.com/5n6chbzh'} noBlank>
                 원클릭3
               </Button>
             </li>
             <li className="list">
-              <Button size="lg" href={' https://tinyurl.com/2mhy4pzs'} noBlank>
+              <Button size="lg" href={' https://tinyurl.com/54m38xmp'} noBlank>
                 원클릭4
               </Button>
             </li>

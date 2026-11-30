@@ -9,7 +9,7 @@ function ModalOneClickGenie({ onClose }: { onClose: () => void }) {
           <p className="list-tit f-bd3">ANDROID</p>
           <ul className="grid-1">
             <li className="list">
-              <Button size="lg" href={'https://tinyurl.com/3wfmxd9p'} noBlank>
+              <Button size="lg" href={' https://tinyurl.com/5bkdbcyn'} noBlank>
                 원클릭
               </Button>
             </li>
@@ -17,7 +17,7 @@ function ModalOneClickGenie({ onClose }: { onClose: () => void }) {
         </div>
         <div className="list-wrap">
           <p className="list-tit f-bd3">
-            IOS{' '}
+            IOS
             <span
               style={{
                 fontSize: '12rem',
@@ -29,7 +29,7 @@ function ModalOneClickGenie({ onClose }: { onClose: () => void }) {
           </p>
           <ul className="grid-1">
             <li className="list">
-              <Button size="lg" href={'https://tinyurl.com/2s4fypxn'} noBlank>
+              <Button size="lg" href={'https://tinyurl.com/bdcmf3ep'} noBlank>
                 원클릭
               </Button>
             </li>
@@ -39,7 +39,7 @@ function ModalOneClickGenie({ onClose }: { onClose: () => void }) {
           <p className="list-tit f-bd3">PC</p>
           <ul className="grid-1">
             <li className="list">
-              <Button size="lg" href={'https://tinyurl.com/3w234e2d'}>
+              <Button size="lg" href={'https://tinyurl.com/bdhau3wt'}>
                 원클릭
               </Button>
             </li>

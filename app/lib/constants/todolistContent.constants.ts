@@ -12,20 +12,20 @@ interface TodoListProps {
 }
 
 export const TODOLIST_CONTENT: TodoListProps = {
-  updateDate: '2026.10.26',
-  version: '13', // 수정될 때마다 버전 변경 해줘서 세션에서 변경 사항 감지
+  updateDate: '2026.11.30',
+  version: '14', // 수정될 때마다 버전 변경 해줘서 세션에서 변경 사항 감지
   content: [
     {
       id: 'todoList0',
-      cntn: '하루 1번 Insomnia 감상 🕺',
+      cntn: '하루 1번 Lowkey 감상 🕺',
       checked: false,
       url: 'https://tinyurl.com/aryt3pfs',
     },
     {
       id: 'todoList1',
-      cntn: 'Insomnia MV 스트리밍 하기',
+      cntn: 'Lowkey MV 스트리밍 하기',
       checked: false,
-      url: 'https://youtu.be/RgkoXU4BlOE?si=6jtNygoNFhjVPW-h',
+      url: 'https://youtu.be/e5CWgZVzsvQ?si=6Jj0-kewCFxzyEHw',
     },
     {
       id: 'todoList2',

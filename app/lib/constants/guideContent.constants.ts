@@ -52,7 +52,7 @@ import * as TITLE from './title.constant';
 
 export const STREAMING_LIST_CONTENT: CommonContentProps = {
   label: TITLE.STREAMING_LIST,
-  updateDate: '2026.10.26',
+  updateDate: '2026.11.30',
   uniqueId: 'streamingList',
   content: [
     {
@@ -179,7 +179,7 @@ export const RADIO_APPLICATION_GUIDE: CommonContentProps = {
       image: [RadioSBSGuide],
       links: [
         {
-          link: 'sms:%231077?body=라이즈의 Insomnia 신청합니다.',
+          link: 'sms:%231077?body=라이즈x플레이브의 Lowkey 신청합니다.',
           linkTxt: 'SBS 파워 FM 라디오 문자 신청',
         },
       ],
@@ -189,7 +189,7 @@ export const RADIO_APPLICATION_GUIDE: CommonContentProps = {
       image: [RadioKBSGuide],
       links: [
         {
-          link: 'sms:%238910?body=라이즈의 Insomnia 신청합니다.',
+          link: 'sms:%238910?body=라이즈x플레이브의 Lowkey 신청합니다.',
           linkTxt: 'KBS COOL FM 라디오 문자 신청',
         },
       ],
@@ -199,7 +199,7 @@ export const RADIO_APPLICATION_GUIDE: CommonContentProps = {
       image: [RadioMBCGuide],
       links: [
         {
-          link: 'sms:%238000?body=라이즈의 Insomnia 신청합니다.',
+          link: 'sms:%238000?body=라이즈x플레이브의 Lowkey 신청합니다.',
           linkTxt: 'MBC FM4U 라디오 문자 신청',
         },
       ],
@@ -231,8 +231,8 @@ export const MUSIC_VIDEO_GUIDE = [
         image: [MusicVideoGuide, MusicVideoGuideEn],
         links: [
           {
-            link: 'https://youtu.be/RgkoXU4BlOE?si=6jtNygoNFhjVPW-h',
-            linkTxt: 'Insomnia 뮤비 스밍 바로가기',
+            link: 'https://youtu.be/e5CWgZVzsvQ?si=6Jj0-kewCFxzyEHw',
+            linkTxt: 'Lowkey 뮤비 스밍 바로가기',
           },
         ],
       },
